@@ -1,4 +1,4 @@
-# Intelligent Real-Time Face Mask Detection System
+﻿# Intelligent Real-Time Face Mask Detection System
 
 A real-time **deep learning and computer vision** system that detects whether individuals in a live webcam feed are wearing a face mask. Built using **MobileNetV2 transfer learning** in TensorFlow/Keras paired with OpenCV Haar Cascade face detection.
 
@@ -24,7 +24,7 @@ face-mask-detection-system/
 │   ├── Code_Explanation.pdf
 │   └── Presentation.pptx
 └── images/
-    └── team_group.png
+    └── face_mask_preview.jpg
 ```
 
 ---
@@ -42,3 +42,4 @@ python face_detect.py      # Train MobileNetV2 & launch live mask detector
 **Mohamed Ahmed Hemida** — Mechatronics Engineering  
 - GitHub: [@mhemida0](https://github.com/mhemida0)  
 - LinkedIn: [linkedin.com/in/mhemida0](https://www.linkedin.com/in/mhemida0/)
+
